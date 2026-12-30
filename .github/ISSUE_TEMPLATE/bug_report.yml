@@ -1,0 +1,26 @@
+name: Bug report / バグ報告
+description: Report a reproducible bug / 再現可能なバグを報告する
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Description / 概要
+      description: What happened and what you expected? / 実際に起きたことと期待した動作
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce / 再現手順
+      placeholder: |
+        1. ...
+        2. ...
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment / 環境
+      description: OS, version/commit, and relevant tool versions (do not include secrets or private hostnames)
+    validations:
+      required: false

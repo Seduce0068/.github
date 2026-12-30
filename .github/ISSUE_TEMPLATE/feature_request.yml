@@ -1,0 +1,22 @@
+name: Feature request / 機能要望
+description: Suggest an improvement or new idea / 改善提案や新しいアイデア
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or motivation / 課題・背景
+      description: What problem does this solve? / どのような課題を解決したいか
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution / 提案内容
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered / 代替案（任意）
+    validations:
+      required: false

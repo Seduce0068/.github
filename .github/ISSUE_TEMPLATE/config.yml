@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security Vulnerability / セキュリティ脆弱性報告
+    url: https://github.com/Seduce0068/.github/blob/master/SECURITY.md
+    about: Please do not report security vulnerabilities in public issues. / 公開 Issue での脆弱性報告はご遠慮ください。
