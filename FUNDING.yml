@@ -1,0 +1,4 @@
+# Default funding links for Seduce0068 repositories (OpenPay / JPYC).
+# Individual repositories can override this by adding their own .github/FUNDING.yml.
+custom:
+  - https://open-pay.jp/tip/0x0489763d8eE34767ef409A814f274B1f46D45f9C?token=jpyc&name=Seduce0068&color=%232563eb
